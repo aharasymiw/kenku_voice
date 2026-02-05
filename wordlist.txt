@@ -1,0 +1,144 @@
+============================================================
+KENKU VOICE - Test Vocabulary Recording Guide
+============================================================
+
+Total words to record: 122
+
+RECORDING TIPS:
+- Use a quiet environment
+- Speak clearly and consistently
+- Leave a small pause before and after each word
+- Save each word as: clips/<word>/<word>_001_<speaker>.wav
+- Or save flat: clips/<word>.wav
+
+RECOMMENDED TOOLS:
+- QuickTime Player (built into macOS)
+- Audacity (free, cross-platform)
+- Audio Hijack / Fission (Rogue Amoeba)
+
+============================================================
+WORD LIST (alphabetical)
+============================================================
+
+  1. [ ] a
+  2. [ ] always
+  3. [ ] and
+  4. [ ] angry
+  5. [ ] are
+  6. [ ] attack
+  7. [ ] back
+  8. [ ] bad
+  9. [ ] bear
+ 10. [ ] brave
+ 11. [ ] but
+ 12. [ ] can
+ 13. [ ] careful
+ 14. [ ] castle
+ 15. [ ] cave
+ 16. [ ] certainly
+ 17. [ ] charge
+ 18. [ ] chest
+ 19. [ ] close
+ 20. [ ] danger
+ 21. [ ] defend
+ 22. [ ] door
+ 23. [ ] down
+ 24. [ ] dragon
+ 25. [ ] dungeon
+ 26. [ ] eight
+ 27. [ ] enemy
+ 28. [ ] farewell
+ 29. [ ] fight
+ 30. [ ] five
+ 31. [ ] follow
+ 32. [ ] forest
+ 33. [ ] forward
+ 34. [ ] four
+ 35. [ ] friend
+ 36. [ ] give
+ 37. [ ] go
+ 38. [ ] goblin
+ 39. [ ] gold
+ 40. [ ] good
+ 41. [ ] goodbye
+ 42. [ ] greetings
+ 43. [ ] happy
+ 44. [ ] hello
+ 45. [ ] help
+ 46. [ ] here
+ 47. [ ] hide
+ 48. [ ] how
+ 49. [ ] i
+ 50. [ ] if
+ 51. [ ] indeed
+ 52. [ ] inn
+ 53. [ ] is
+ 54. [ ] it
+ 55. [ ] key
+ 56. [ ] left
+ 57. [ ] listen
+ 58. [ ] look
+ 59. [ ] loud
+ 60. [ ] map
+ 61. [ ] maybe
+ 62. [ ] never
+ 63. [ ] nine
+ 64. [ ] no
+ 65. [ ] not
+ 66. [ ] one
+ 67. [ ] open
+ 68. [ ] or
+ 69. [ ] orc
+ 70. [ ] perhaps
+ 71. [ ] potion
+ 72. [ ] quiet
+ 73. [ ] rat
+ 74. [ ] retreat
+ 75. [ ] right
+ 76. [ ] river
+ 77. [ ] road
+ 78. [ ] run
+ 79. [ ] sad
+ 80. [ ] scared
+ 81. [ ] search
+ 82. [ ] seven
+ 83. [ ] shield
+ 84. [ ] silver
+ 85. [ ] six
+ 86. [ ] skeleton
+ 87. [ ] speak
+ 88. [ ] spider
+ 89. [ ] stop
+ 90. [ ] stranger
+ 91. [ ] sword
+ 92. [ ] take
+ 93. [ ] tavern
+ 94. [ ] ten
+ 95. [ ] that
+ 96. [ ] the
+ 97. [ ] then
+ 98. [ ] there
+ 99. [ ] they
+100. [ ] this
+101. [ ] three
+102. [ ] town
+103. [ ] treasure
+104. [ ] troll
+105. [ ] two
+106. [ ] up
+107. [ ] village
+108. [ ] wait
+109. [ ] was
+110. [ ] we
+111. [ ] welcome
+112. [ ] what
+113. [ ] when
+114. [ ] where
+115. [ ] which
+116. [ ] who
+117. [ ] why
+118. [ ] will
+119. [ ] wolf
+120. [ ] yes
+121. [ ] you
+122. [ ] zombie
